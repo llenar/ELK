@@ -17,3 +17,21 @@
 <img width="1557" height="863" alt="image" src="https://github.com/user-attachments/assets/455b5e72-187d-45e2-b910-4e55896c2d78" />
 
 
+## Задание 3. Logstash
+
+Установите и запустите Logstash и Nginx. С помощью Logstash отправьте access-лог Nginx в Elasticsearch.
+
+Приведите скриншот интерфейса Kibana, на котором видны логи Nginx.
+
+
+## Задание 4. Filebeat.
+
+Установите и запустите Filebeat. Переключите поставку логов Nginx с Logstash на Filebeat.
+
+Приведите скриншот интерфейса Kibana, на котором видны логи Nginx, которые были отправлены через Filebeat.
+
+## Ответ 4
+
+<img width="1216" height="763" alt="image" src="https://github.com/user-attachments/assets/6c62be6d-b4a4-4ecb-9e01-17835efbe668" />
+
+
